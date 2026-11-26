@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bean" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9D6038"/><stop offset="1" stop-color="#4A2B1D"/></linearGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6E9B65"/><stop offset="1" stop-color="#244F3A"/></linearGradient>
+</defs>
+<circle cx="256" cy="256" r="238" fill="#F5F0E3"/>
+<path d="M248 179C178 92 92 116 82 193c-7 57 59 93 154 63 20-6 28-32 12-77Z" fill="url(#leaf)" stroke="#244F3A" stroke-width="9"/>
+<path d="M264 180c47-93 137-84 161-18 20 55-31 108-129 101-25-2-40-30-32-83Z" fill="#7EA66B" stroke="#244F3A" stroke-width="9"/>
+<path d="M248 191 140 153M270 188l112-38" fill="none" stroke="#D8E5C9" stroke-width="8" stroke-linecap="round"/>
+<path d="M256 205c-77 0-132 67-121 155 10 80 67 116 121 116s111-36 121-116c11-88-44-155-121-155Z" fill="#B84C3B" stroke="#8F352B" stroke-width="10"/>
+<path d="M256 224c-30 44-37 108-1 198" fill="none" stroke="#F4C6A4" stroke-width="10" stroke-linecap="round"/>
+<path d="M256 261c-61-65-111-27-91 35 17 52 57 78 91 82 34-4 74-30 91-82 20-62-30-100-91-35Z" fill="url(#bean)" stroke="#3C251B" stroke-width="9"/>
+<path d="M256 273c-27 28-28 66 0 91 28-25 27-63 0-91Z" fill="none" stroke="#E5C5A1" stroke-width="9" stroke-linecap="round"/>
+<path d="M118 400c38 38 86 58 138 58s100-20 138-58" fill="none" stroke="#D5B77A" stroke-width="8" stroke-linecap="round"/>
+</svg>
